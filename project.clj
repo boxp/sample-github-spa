@@ -38,7 +38,7 @@
 
   :profiles
   {:dev
-   {:dependencies [[binaryage/devtools "1.0.6"]]
+   {:dependencies [[binaryage/devtools "1.0.7"]]
     :plugins      [[lein-figwheel "0.5.20"]
                    [lein-cljfmt "0.9.2"]]}
    :prod { }
