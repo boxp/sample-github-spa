@@ -20,7 +20,7 @@
   :dependencies [[org.clojure/clojure "1.12.7"]
                  [org.clojure/clojurescript "1.11.121"]
                  [reagent "0.10.0"]
-                 [re-frame "0.12.0"]
+                 [re-frame "1.4.7"]
                  [secretary "1.2.3"]
                  [kibu/pushy "0.3.8"]
                  [day8.re-frame/http-fx "0.2.4"]
