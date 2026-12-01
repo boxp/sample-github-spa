@@ -19,7 +19,7 @@
 (defproject sample-github-spa "0.1.0-SNAPSHOT"
   :dependencies [[org.clojure/clojure "1.12.7"]
                  [org.clojure/clojurescript "1.11.121"]
-                 [reagent "0.10.0"]
+                 [reagent "2.0.1"]
                  [re-frame "0.12.0"]
                  [secretary "1.2.3"]
                  [kibu/pushy "0.3.8"]
