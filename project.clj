@@ -17,7 +17,7 @@
             :depends-on #{:cljs-base}}})
 
 (defproject sample-github-spa "0.1.0-SNAPSHOT"
-  :dependencies [[org.clojure/clojure "1.12.7"]
+  :dependencies [[org.clojure/clojure "1.12.8"]
                  [org.clojure/clojurescript "1.11.121"]
                  [reagent "0.10.0"]
                  [re-frame "0.12.0"]
