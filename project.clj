@@ -24,7 +24,7 @@
                  [secretary "1.2.3"]
                  [kibu/pushy "0.3.8"]
                  [day8.re-frame/http-fx "0.2.4"]
-                 [cljsjs/firebase "5.7.3-1"]]
+                 [cljsjs/firebase "9.6.8-0"]]
 
   :plugins [[lein-cljsbuild "1.1.8"]]
 
